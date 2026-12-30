@@ -713,5 +713,17 @@
         length="56010959"
         type="application/octet-stream" />
     </item>
+    <item>
+      <title>InspoFlow 1.0.59</title>
+      <pubDate>Wed, 30 Dec 2026 17:13:15 +0000</pubDate>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>1.0.59</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/hiyuno/inspoflow_updates/releases/download/v1.0.59/InspoFlow-1.0.59.dmg"
+        sparkle:edSignature="gUz6IAMmkQjnGTfAOfF1Iz0H0MVIL1YjERxtx9QTqgP0caczG9EfYyJW1Jp1bhk923KgIQD8fkPrnxFDAXGmDQ=="
+        length="56131397"
+        type="application/octet-stream" />
+    </item>
   </channel>
 </rss>
